@@ -1,0 +1,21 @@
+{
+  "sessionId": "77a590b4-97ae-4111-88f3-b83ca2bb17c9",
+  "name": "Maak een todo app voor op",
+  "createdAt": "2026-12-06T20:13:50.214Z",
+  "filename": "77a590b4-97ae-4111-88f3-b83ca2bb17c9.json",
+  "geminiStarted": false,
+  "messages": [
+    {
+      "id": "5b8a4b09-277c-4a14-849b-6a6d94387abc",
+      "role": "user",
+      "content": "Maak een todo app voor op mijn iphone. Hij moet adhd bestendig zijn ik wil kunnen inspreken en kunnen plannen. Ik wil ook taken kunen afronden in stem modus. Ik wil een 2 weken planner hij moet op elke zondag resetten naar de nieuwe week en de niet afgeronde taken moeten dan in een todo verzamelbox komen ik moet ze van daaruit makkelijk kunnen toewijzen aan dagen heb je vragen?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T20:13:50.533Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
+}
