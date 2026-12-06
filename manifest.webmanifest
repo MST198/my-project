@@ -1,0 +1,19 @@
+{
+  "name": "FocusFlow — ADHD Planner",
+  "short_name": "FocusFlow",
+  "description": "ADHD-bestendige 2-weken todo planner met stem-modus, verzamelbox en automatische zondag-reset.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F4EE",
+  "theme_color": "#2E6F5E",
+  "lang": "nl-NL",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
