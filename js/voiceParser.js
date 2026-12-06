@@ -120,6 +120,11 @@ export function parseSingleTaskUtterance(segment, cycle, defaultDate = null) {
   const schedule = extractSchedule(text, cycle, defaultDate);
   let cleanedTitle = schedule.cleanedText;
 
+  // If user framed the command as "Zet <task> in (de) verzamelbox", strip the wrapper "zet"
+  if (schedule.explicitBox) {
+    cleanedTitle = cleanedTitle.replace(/^zet\s+/i, '');
+  }
+
   // Detect optional ADHD energy hints if explicitly used as suffix/tag
   let energy = null;
   const energyChecks = [
